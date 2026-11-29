@@ -9,7 +9,20 @@
     "geom:bbox":"-16.665,13.44735,-16.665,13.44735",
     "geom:latitude":13.44735,
     "geom:longitude":-16.665,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2413107",
+    "gn:asciiname":"New Jeshwang",
+    "gn:country_code":"GM",
+    "gn:dem":17,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640501,
+    "gn:latitude":13.44735,
+    "gn:longitude":-16.665,
+    "gn:modification_date":"2023-12-02",
+    "gn:name":"New Jeshwang",
     "gn:population":20878,
+    "gn:timezone":"Africa/Banjul",
     "iso:country":"GM",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562623 (Kanifing), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640501: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640501"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895028193,
-    "wof:lastmodified":1795735254,
+    "wof:lastmodified":1795932534,
     "wof:name":"New Jeshwang",
     "wof:parent_id":1108562623,
     "wof:placetype":"locality",

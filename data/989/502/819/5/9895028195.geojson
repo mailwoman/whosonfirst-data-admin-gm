@@ -9,7 +9,19 @@
     "geom:bbox":"-16.6855,13.38753,-16.6855,13.38753",
     "geom:latitude":13.38753,
     "geom:longitude":-16.6855,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Sinchu Sorry",
+    "gn:country_code":"GM",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640504,
+    "gn:latitude":13.38753,
+    "gn:longitude":-16.6855,
+    "gn:modification_date":"2023-12-01",
+    "gn:name":"Sinchu Sorry",
     "gn:population":7687,
+    "gn:timezone":"Africa/Banjul",
     "iso:country":"GM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890413349 (Kombo North), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640504: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640504"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028195,
-    "wof:lastmodified":1795735254,
+    "wof:lastmodified":1795932534,
     "wof:name":"Sinchu Sorry",
     "wof:parent_id":890413349,
     "wof:placetype":"locality",

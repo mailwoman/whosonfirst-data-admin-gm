@@ -9,7 +9,19 @@
     "geom:bbox":"-16.67261,13.42558,-16.67261,13.42558",
     "geom:latitude":13.42558,
     "geom:longitude":-16.67261,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Talinding",
+    "gn:country_code":"GM",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640502,
+    "gn:latitude":13.42558,
+    "gn:longitude":-16.67261,
+    "gn:modification_date":"2023-12-02",
+    "gn:name":"Talinding",
     "gn:population":48687,
+    "gn:timezone":"Africa/Banjul",
     "iso:country":"GM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562623 (Kanifing), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640502: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640502"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028194,
-    "wof:lastmodified":1795735254,
+    "wof:lastmodified":1795932534,
     "wof:name":"Talinding",
     "wof:parent_id":1108562623,
     "wof:placetype":"locality",
