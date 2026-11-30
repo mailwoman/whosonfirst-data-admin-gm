@@ -13,15 +13,70 @@
     "lbl:bbox":"-16.45389,13.33222,-16.41389,13.37222",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=421176873 name=l\u00e0mina language=cat privateuse=preferred: \"The names rows are translations of lamin, the nuclear-lamina protein, not names of the Gambian town.\"",
+            "property":"name:cat_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421176873 name=\u039b\u03b1\u03bc\u03af\u03bd\u03b7 language=ell privateuse=preferred: \"The names rows are translations of lamin, the nuclear-lamina protein, not names of the Gambian town.\"",
+            "property":"name:ell_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421176873 name=Lamina language=glg privateuse=preferred: \"The names rows are translations of lamin, the nuclear-lamina protein, not names of the Gambian town.\"",
+            "property":"name:glg_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421176873 name=Lamina language=ita privateuse=preferred: \"The names rows are translations of lamin, the nuclear-lamina protein, not names of the Gambian town.\"",
+            "property":"name:ita_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421176873 name=Lamina language=por privateuse=preferred: \"The names rows are translations of lamin, the nuclear-lamina protein, not names of the Gambian town.\"",
+            "property":"name:por_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421176873 name=Laminas language=lit privateuse=preferred: \"The names rows are translations of lamin, the nuclear-lamina protein, not names of the Gambian town.\"",
+            "property":"name:lit_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421176873 name=Laminy language=pol privateuse=preferred: \"The names rows are translations of lamin, the nuclear-lamina protein, not names of the Gambian town.\"",
+            "property":"name:pol_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421176873 name=\u041b\u0430\u043c\u0438\u043d\u044b language=rus privateuse=preferred: \"The names rows are translations of lamin, the nuclear-lamina protein, not names of the Gambian town.\"",
+            "property":"name:rus_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421176873 name=lamina language=ita privateuse=variant: \"The names rows are translations of lamin, the nuclear-lamina protein, not names of the Gambian town.\"",
+            "property":"name:ita_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421176873 name=lamina language=por privateuse=variant: \"The names rows are translations of lamin, the nuclear-lamina protein, not names of the Gambian town.\"",
+            "property":"name:por_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421176873 name=lamina language=spa privateuse=preferred: \"The names rows are translations of lamin, the nuclear-lamina protein, not names of the Gambian town.\"",
+            "property":"name:spa_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421176873 name=\u6838\u7ea4\u5c42\u86cb\u767d language=zho privateuse=preferred: \"The names rows are translations of lamin, the nuclear-lamina protein, not names of the Gambian town.\"",
+            "property":"name:zho_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421176873 name=Lamine language=fra privateuse=preferred: \"The names rows are translations of lamin, the nuclear-lamina protein, not names of the Gambian town.\"",
+            "property":"name:fra_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=421176873 name=Lamine language=nld privateuse=preferred: \"The names rows are translations of lamin, the nuclear-lamina protein, not names of the Gambian town.\"",
+            "property":"name:nld_x_preferred"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":9.0,
     "mz:note":"quattroshapes points import (201603)",
     "name:bos_x_preferred":[
         "Lamin"
-    ],
-    "name:cat_x_preferred":[
-        "l\u00e0mina"
     ],
     "name:ces_x_preferred":[
         "Lamin"
@@ -32,23 +87,14 @@
     "name:deu_x_preferred":[
         "Lamin"
     ],
-    "name:ell_x_preferred":[
-        "\u039b\u03b1\u03bc\u03af\u03bd\u03b7"
-    ],
     "name:eng_x_preferred":[
         "lamin"
     ],
     "name:fas_x_preferred":[
         "\u0644\u0627\u0645\u06cc\u0646"
     ],
-    "name:fra_x_preferred":[
-        "Lamine"
-    ],
     "name:fra_x_variant":[
         "lamine"
-    ],
-    "name:glg_x_preferred":[
-        "Lamina"
     ],
     "name:hrv_x_preferred":[
         "Lamin"
@@ -56,41 +102,11 @@
     "name:hun_x_preferred":[
         "Lamin"
     ],
-    "name:ita_x_preferred":[
-        "Lamina"
-    ],
-    "name:ita_x_variant":[
-        "lamina"
-    ],
     "name:jpn_x_preferred":[
         "\u30e9\u30df\u30f3"
     ],
-    "name:lit_x_preferred":[
-        "Laminas"
-    ],
-    "name:nld_x_preferred":[
-        "Lamine"
-    ],
     "name:nld_x_variant":[
         "lamine"
-    ],
-    "name:pol_x_preferred":[
-        "Laminy"
-    ],
-    "name:por_x_preferred":[
-        "Lamina"
-    ],
-    "name:por_x_variant":[
-        "lamina"
-    ],
-    "name:rus_x_preferred":[
-        "\u041b\u0430\u043c\u0438\u043d\u044b"
-    ],
-    "name:spa_x_preferred":[
-        "lamina"
-    ],
-    "name:zho_x_preferred":[
-        "\u6838\u7ea4\u5c42\u86cb\u767d"
     ],
     "qs:gn_country":"GM",
     "qs:gn_fcode":"PPL",
@@ -139,7 +155,7 @@
         }
     ],
     "wof:id":421176873,
-    "wof:lastmodified":1690921833,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lamin",
     "wof:parent_id":890413199,
     "wof:placetype":"locality",
